@@ -1,0 +1,4 @@
+size,confirmed_mw,next_mw,next_clean,persistence_pct,no_next_10k,no_next_10k_pct
+float_75m_plus,192,83,89,48.3,16,8.3
+float_under_75m,548,372,55,87.1,116,21.2
+unknown,15,7,1,87.5,6,40.0

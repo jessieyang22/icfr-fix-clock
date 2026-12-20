@@ -1,0 +1,13 @@
+tag,mw_all,share_all_pct,persistence_all_pct,mw_75m_plus,share_75m_plus_pct,next_mw_75m_plus,next_clean_75m_plus,persistence_75m_plus_pct
+itgc,104,13.8,56.0,54,28.1,19,30,38.8
+seg_duties,238,31.5,81.4,39,20.3,19,18,51.4
+staffing,175,23.2,84.7,32,16.7,17,9,65.4
+close_process,151,20.0,66.2,53,27.6,25,26,49.0
+revenue,60,7.9,56.0,34,17.7,15,14,51.7
+income_tax,27,3.6,50.0,14,7.3,5,9,
+inventory,29,3.8,62.5,17,8.9,4,9,
+complex_nonroutine,79,10.5,58.2,34,17.7,12,21,36.4
+review_precision,35,4.6,51.7,15,7.8,3,11,
+risk_assessment_coso,261,34.6,68.9,88,45.8,34,49,41.0
+third_party_soc,15,2.0,,7,3.6,3,3,
+(no tag),188,24.9,82.6,30,15.6,16,8,66.7

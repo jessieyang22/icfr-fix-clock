@@ -1,0 +1,14 @@
+{
+ "tuning": {
+  "correct": 30,
+  "n": 30
+ },
+ "holdout": {
+  "correct": 25,
+  "n": 25
+ },
+ "spotcheck": {
+  "correct": 22,
+  "n": 23
+ }
+}
